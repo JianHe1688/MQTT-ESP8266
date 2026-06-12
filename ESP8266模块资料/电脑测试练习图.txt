@@ -1,0 +1,5 @@
+USB转TTL			ESP8266-01S
+TX				RX
+RX				TX 
+VCC				VCC 
+GND				GND
